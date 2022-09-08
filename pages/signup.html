@@ -45,8 +45,9 @@
 						$("#processor_shower").fadeOut();
 						$("#loader_side_success").fadeIn();
 						$("#msg_success").text(dataJson["msg"]);
-						alert("account created successfully");
+						//alert("account created successfully");
 						//we can redirect the user to the Dashboard environment...
+						location.assign("verify.html");
 						//before the redirect, we can use a successful pop-up...
 					}else{
 						$("#processor_shower").fadeOut();
